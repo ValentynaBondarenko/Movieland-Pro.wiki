@@ -29,3 +29,33 @@
     ]
   }'
 `
+
+`curl -X PUT http://localhost:8080/api/v1/movies/1 \
+  -H "Content-Type: application/json" \
+  -u admin:admin123 \
+  -d '{
+    "nameUkrainian": "Мої думки тихі (оновлено)",
+    "nameNative": "My Thoughts Are Silent (Updated)",
+    "yearOfRelease": 2019,
+    "description": "Оновлений опис української комедійної драми.",
+    "price": 160.0,
+    "rating": 8.3,
+    "picturePath": "/images/my_thoughts_are_silent_updated.jpg",
+    "countries": [
+      {
+        "id": 1,
+        "name": "Ukraine"
+      }
+    ],
+    "genres": [
+      {
+        "id": 2,
+        "name": "Drama"
+      },
+      {
+        "id": 5,
+        "name": "Comedy"
+      }
+    ]
+  }'
+`
