@@ -1,3 +1,7 @@
+`http://localhost:8080/api/v1/movies?sortBy=yearOfRelease&order=asc&page=1&size=10`
+`curl -X GET "http://localhost:8080/api/v1/movies?sortBy=yearOfRelease&order=asc&page=1&size=10" \
+     -H "Accept: application/json"`
+
 `curl -X GET http://localhost:8080/api/v1/movies -H "Accept: application/json"`
 
 `curl -X POST http://localhost:8080/api/v1/movies \
