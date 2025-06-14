@@ -38,7 +38,7 @@
   -H "Content-Type: application/json" \
   -u admin:admin123 \
   -d '{
-    "nameUkrainian": "Мої думки тихі (оновлено)",
+    "nameUkrainian": "Мої думки не тихі",
     "nameNative": "My Thoughts Are Silent (Updated)",
     "yearOfRelease": 2019,
     "description": "Оновлений опис української комедійної драми.",
@@ -46,22 +46,14 @@
     "rating": 8.3,
     "picturePath": "/images/my_thoughts_are_silent_updated.jpg",
     "countries": [
-      {
-        "id": 1,
-        "name": "Ukraine"
-      }
+      { "id": 1, "name": "Ukraine" }
     ],
     "genres": [
-      {
-        "id": 2,
-        "name": "Drama"
-      },
-      {
-        "id": 5,
-        "name": "Comedy"
-      }
+      { "id": 2, "name": "драма" },
+      { "id": 5, "name": "комедія" }
     ]
   }'
+
 `
 
 `curl -X GET "http://localhost:8080/api/v1/movies?sortBy=rating&order=desc" \
