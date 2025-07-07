@@ -28,3 +28,11 @@
                +------------------------+
                |    GenreRepository     |  ← JPA-репозиторій
                +------------------------+
+
+
+
+GenreServiceImpl
+    └── depends on → GenreProvider
+                      └── implemented by → GenreCacheProxy
+                                               └── uses → GenreRepository
+                                               └── has  → CacheProxy<Genre>
